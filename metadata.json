@@ -1,0 +1,6 @@
+{
+  "name": "XY Shop Stock Manager",
+  "description": "Stock management and reporting system for XY Shop in Kicukiro, Kigali, featuring shopkeeper login, product operations, stock-in/out records, and granular reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
